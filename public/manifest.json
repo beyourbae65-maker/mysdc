@@ -1,0 +1,17 @@
+{
+  "short_name": "MYDSC Dental",
+  "name": "Praktek Mandiri Dokter Gigi MYDSC",
+  "description": "Sistem antrean, rekam medis ringkas, dan pendaftaran klinik dokter gigi MYDSC.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#ffffff",
+  "theme_color": "#0d9488",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "type": "image/svg+xml",
+      "sizes": "192x192 512x512"
+    }
+  ]
+}
